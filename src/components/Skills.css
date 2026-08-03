@@ -1,0 +1,104 @@
+/* ─── Skills – Dark Premium ──────────────────────── */
+.skills-section {
+  background: transparent;
+  position: relative;
+}
+.skills-section::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(to right, transparent, var(--border), transparent);
+}
+.skills-container { max-width: 820px; margin: 0 auto; }
+.skills-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800; color: var(--txt-h);
+  font-family: 'Outfit', sans-serif;
+  background: linear-gradient(135deg, var(--txt-h), var(--accent-2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.skills-grid {
+  display: grid; grid-template-columns: 1fr; gap: 1.25rem;
+}
+@media (min-width: 640px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+.skill-category-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+  transition: all 0.35s ease;
+  position: relative; overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+.skill-category-card::before {
+  content: '';
+  position: absolute; inset: 0;
+  border-radius: var(--radius-xl); padding: 1px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-3), var(--teal));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out; mask-composite: exclude;
+  opacity: 0; transition: opacity 0.35s;
+}
+.skill-category-card::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-3));
+  opacity: 0; transition: opacity 0.3s;
+}
+.skill-category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(139,92,246,0.08);
+  background: var(--card-bg-hover);
+}
+.skill-category-card:hover::before { opacity: 1; }
+.skill-category-card:hover::after  { opacity: 1; }
+.skill-category-header {
+  display: flex; align-items: center; gap: 0.85rem;
+  margin-bottom: 1.4rem; padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border);
+}
+.skill-icon-box {
+  width: 42px; height: 42px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--accent-bg), rgba(167,139,250,0.06));
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.15rem; transition: all 0.3s ease; flex-shrink: 0;
+}
+.skill-category-card:hover .skill-icon-box {
+  background: linear-gradient(135deg, var(--accent-hot), var(--accent-neon));
+  border-color: transparent;
+  box-shadow: 0 6px 20px var(--accent-glow-sm);
+}
+.skill-icon { font-size: 1.15rem; }
+.skill-category-title {
+  font-size: 1rem; font-weight: 800; color: var(--txt-h);
+  margin: 0; font-family: 'Outfit', sans-serif; letter-spacing: -0.01em;
+}
+.skills-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.skill-badge {
+  padding: 0.42rem 0.9rem;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem; font-weight: 600; color: var(--txt-2);
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  transition: all 0.25s ease; cursor: default;
+  font-family: 'Space Grotesk', sans-serif;
+}
+.skill-badge:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent-2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(139,92,246,0.2);
+}
+
+.skill-icon-img {
+  width: 22px; height: 22px;
+  object-fit: contain;
+}
+
+.skill-badge-icon {
+  width: 15px; height: 15px;
+  object-fit: contain;
+  flex-shrink: 0;
+}

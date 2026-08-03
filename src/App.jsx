@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Sidebar from './components/Sidebar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -11,9 +11,11 @@ import Contact from './components/Contact';
 import MobileNav from './components/MobileNav';
 
 function App() {
+  const [sidebarOpen, setSidebarOpen] = useState(true);
+
   return (
-    <div className="layout-wrapper bg-[#0a0a0f]">
-      <Sidebar />
+    <div className={`layout-wrapper ${sidebarOpen ? '' : 'sidebar-collapsed'}`}>
+      <Sidebar isOpen={sidebarOpen} onToggle={() => setSidebarOpen(o => !o)} />
       <MobileNav />
       <main className="main-content">
         <Hero />
