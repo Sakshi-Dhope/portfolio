@@ -1,16 +1,101 @@
-# React + Vite
+# 🌌 Sakshi Dhope — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> Personal portfolio website built with **React + Vite**, featuring a deep space dark theme, smooth animations, and a fully responsive layout.
 
-Currently, two official plugins are available:
+🔗 **Live:** [sakshidhope.github.io/portfolio](https://github.com/Sakshi-Dhope/portfolio)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🌠 **Deep Space Theme** — dark nebula background with subtle starfield
+- ☰ **Collapsible Sidebar** — desktop sidebar with burger toggle
+- 🖼️ **Real Tech Logos** — devicon SVG icons for every technology
+- 📄 **Resume Download** — one-click PDF download
+- 🎨 **Glassmorphism Cards** — frosted glass UI components
+- ⚡ **Smooth Animations** — scroll reveal, typing effect, hover transitions
+- 📱 **Fully Responsive** — mobile nav + desktop sidebar
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+
+| Layer      | Technology                        |
+|------------|-----------------------------------|
+| Frontend   | React.js, JavaScript              |
+| Styling    | Vanilla CSS, CSS Variables        |
+| Build Tool | Vite                              |
+| Icons      | Devicons CDN                      |
+| Fonts      | Google Fonts (Inter, Outfit, Space Grotesk) |
+
+---
+
+## 📂 Sections
+
+| Section      | Description                            |
+|--------------|----------------------------------------|
+| Hero         | Intro, typing animation, profile photo |
+| About        | Bio, info cards, tech stack            |
+| Education    | Academic timeline                      |
+| Experience   | Internship at SETTribe LLP             |
+| Projects     | Live project cards with carousel       |
+| Skills       | Categorized skill grid with logos      |
+| Certificates | Certificate gallery with modal view    |
+| Contact      | Links — email, GitHub, LinkedIn        |
+
+---
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repo
+git clone https://github.com/Sakshi-Dhope/portfolio.git
+cd portfolio
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+```
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+├── components/
+│   ├── Hero.jsx / Hero.css
+│   ├── About.jsx / About.css
+│   ├── Education.jsx / Education.css
+│   ├── Experience.jsx / Experience.css
+│   ├── Projects.jsx / Projects.css
+│   ├── Skills.jsx / Skills.css
+│   ├── Certificates.jsx / Certificates.css
+│   ├── Contact.jsx / Contact.css
+│   ├── Sidebar.jsx / Sidebar.css
+│   └── MobileNav.jsx / MobileNav.css
+├── App.jsx
+├── index.css        ← Design tokens & global styles
+└── main.jsx
+public/
+├── profile.jpg.jpeg
+├── resume.pdf
+└── certificates/
+```
+
+---
+
+## 👩‍💻 About Me
+
+**Sakshi Dhope** — MCA Student & Full Stack Developer  
+📍 Pune, Maharashtra  
+🔗 [LinkedIn](https://www.linkedin.com/in/sakshidhope) · [GitHub](https://github.com/Sakshi-Dhope) · [Email](mailto:sakshidhope10@gmail.com)
+
+---
+
+© 2025 Sakshi Dhope. All rights reserved.

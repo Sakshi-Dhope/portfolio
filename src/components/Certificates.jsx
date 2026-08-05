@@ -144,10 +144,13 @@ const Certificates = () => {
     <section id="certificates" className="cert-section">
       <div className="cert-container">
         <div className="cert-header-wrap">
-          <div className="section-divider" style={{marginBottom: 0}}>
-            <h2 className="cert-title">
-              Certifications
+          <div>
+            <h2 className="section-title">
+               <span>Certifications</span>
             </h2>
+            <p className="section-sub" style={{ marginBottom: '1.5rem' }}>
+              Professional certifications, national level accreditations, and course completions.
+            </p>
           </div>
 
           {/* Slider Controls */}

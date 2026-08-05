@@ -54,11 +54,10 @@ const skillCategories = [
 const Skills = () => {
   return (
     <section id="skills" className="skills-section">
-      <div className="skills-container">
+      <div className="section-inner">
         <div className="skills-content fade-in-up">
-          <div className="section-divider">
-            <h2 className="skills-title">Skills</h2>
-          </div>
+          <h2 className="section-title">Technical <span>Skills</span></h2>
+          <p className="section-sub">Languages, frameworks, databases, and developer tools I use daily.</p>
 
           <div className="skills-grid">
             {skillCategories.map((cat, ci) => (

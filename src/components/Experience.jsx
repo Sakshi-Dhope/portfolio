@@ -4,28 +4,35 @@ import './Experience.css';
 const Experience = () => {
   return (
     <section id="experience" className="experience-section">
-      <div className="experience-container">
-        <div className="section-divider">
-          <h2 className="experience-title">
-            Experience
-          </h2>
-        </div>
+      <div className="section-inner experience-centered">
+        <h2 className="section-title">
+          Professional <span>Experience</span>
+        </h2>
+        <p className="section-sub">
+          Real-world industry experience building production web software and APIs.
+        </p>
 
         <div className="experience-card card-shine">
-          <div className="experience-header">
-            <div>
-              <h3 className="experience-role">
-                Software Development Intern
-              </h3>
-              <a href="https://settribe.com/" target="_blank" rel="noreferrer" className="experience-company">
-                @ SETTribe LLP ↗
-              </a>
+          <div className="experience-top-row">
+            <div className="experience-title-wrap">
+              <div className="experience-icon-badge">
+                <span>💼</span>
+              </div>
+              <div className="experience-role-group">
+                <h3 className="experience-role">Software Development Intern</h3>
+                <a href="https://settribe.com/" target="_blank" rel="noreferrer" className="experience-company">
+                  @ SETTribe LLP ↗
+                </a>
+              </div>
             </div>
-            <div className="experience-meta">
+
+            <div className="experience-meta-wrap">
               <span className="tag-pill">Jan 2026 – Present</span>
-              <p className="experience-location">On-site · Pune</p>
+              <span className="experience-location">📍 On-site · Pune</span>
             </div>
           </div>
+
+          <div className="experience-divider" />
 
           <ul className="experience-points">
             {[

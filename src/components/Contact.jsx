@@ -9,12 +9,9 @@ const Contact = () => {
       <div className="contact-bg-gradient" />
 
       <div className="contact-container">
-        
-        <div className="section-divider">
-          <h2 className="contact-title">
-            Get In Touch
-          </h2>
-        </div>
+        <h2 className="section-title" style={{ marginBottom: '1rem' }}>
+          Let's <span>Connect</span>
+        </h2>
 
         <div className="contact-header">
           <div className="contact-status">
@@ -36,6 +33,8 @@ const Contact = () => {
           {/* Email Card */}
           <a
             href="mailto:sakshidhope10@gmail.com"
+            target="_blank"
+            rel="noreferrer"
             className="contact-card link card-shine"
           >
             <div className="contact-icon-wrapper">
@@ -43,21 +42,25 @@ const Contact = () => {
             </div>
             <div>
               <p className="contact-card-label">Email Me</p>
-              <p className="contact-card-value">sakshidhope10@gmail.com</p>
+              <p className="contact-card-value">sakshidhope10@gmail.com ↗</p>
             </div>
           </a>
 
-
           {/* Location Card */}
-          <div className="contact-card card-shine">
+          <a
+            href="https://maps.google.com/?q=Pune,+Maharashtra,+India"
+            target="_blank"
+            rel="noreferrer"
+            className="contact-card link card-shine"
+          >
             <div className="contact-icon-wrapper">
               <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
             </div>
             <div>
               <p className="contact-card-label">Location</p>
-              <p className="contact-card-value" style={{whiteSpace: 'normal', overflow: 'visible', textOverflow: 'clip'}}>Pune, Maharashtra, India</p>
+              <p className="contact-card-value" style={{whiteSpace: 'normal', overflow: 'visible', textOverflow: 'clip'}}>Pune, Maharashtra, India ↗</p>
             </div>
-          </div>
+          </a>
 
           {/* GitHub Card */}
           <a

@@ -3,7 +3,7 @@ import './Hero.css';
 
 const Hero = () => {
   const [text, setText] = useState('');
-  const titles = ['Full Stack Developer', 'Java Developer', 'React Developer', 'Software Developer', 'MCA Student'];
+  const titles = ['Full Stack Developer', 'Java Developer', 'React Developer', 'Software Developer','Web Developer','MCA Student'];
   const [titleIndex, setTitleIndex] = useState(0);
 
   useEffect(() => {
@@ -68,6 +68,12 @@ const Hero = () => {
                 Get in Touch 
               </a>
             </div>
+
+            {/* Scroll cue below buttons */}
+            <div className="hero-scroll">
+              <span>scroll</span>
+              <div className="hero-scroll-line" />
+            </div>
           </div>
 
           {/* ── Photo ── */}
@@ -89,12 +95,6 @@ const Hero = () => {
               Available for new opportunities
             </div>
           </div>
-        </div>
-
-        {/* Scroll cue */}
-        <div className="hero-scroll">
-          <span>scroll</span>
-          <div className="hero-scroll-line" />
         </div>
       </div>
     </section>

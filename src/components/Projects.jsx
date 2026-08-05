@@ -100,10 +100,13 @@ const Projects = () => {
       <div className="projects-container">
         
         <div className="projects-header">
-          <div className="section-divider projects-divider">
-            <h2 className="projects-title">
-              Projects
+          <div>
+            <h2 className="section-title">
+              Featured <span>Projects</span>
             </h2>
+            <p className="section-sub" style={{ marginBottom: '1.5rem' }}>
+              Showcasing web applications, management systems, and e-commerce solutions I've engineered.
+            </p>
           </div>
 
           {/* Slider Navigation Buttons */}
