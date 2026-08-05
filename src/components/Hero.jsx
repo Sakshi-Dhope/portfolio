@@ -68,12 +68,6 @@ const Hero = () => {
                 Get in Touch 
               </a>
             </div>
-
-            {/* Scroll cue below buttons */}
-            <div className="hero-scroll">
-              <span>scroll</span>
-              <div className="hero-scroll-line" />
-            </div>
           </div>
 
           {/* ── Photo ── */}
@@ -95,6 +89,12 @@ const Hero = () => {
               Available for new opportunities
             </div>
           </div>
+        </div>
+
+        {/* Scroll cue centered at bottom of hero section */}
+        <div className="hero-scroll">
+          <span>scroll</span>
+          <div className="hero-scroll-line" />
         </div>
       </div>
     </section>
