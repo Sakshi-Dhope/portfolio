@@ -13,7 +13,7 @@ const techStack = [
 ];
 
 const infoCards = [
-  { icon: '💼', label: 'Experience', value: 'SETTribe LLP', sub: 'Software Dev Intern' },
+  { icon: '💼', label: 'Experience', value: 'RED NEURON LAB', sub: 'Web Developer Intern' },
   { icon: '🎓', label: 'Degree', value: 'MCA Student', sub: 'Pune University' },
   { icon: '📍', label: 'Location', value: 'Pune, India', sub: 'Maharashtra' },
   { icon: '⚡', label: 'Specialization', value: 'Java Full Stack', sub: 'Spring Boot & React' },

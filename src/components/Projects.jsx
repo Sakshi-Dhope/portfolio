@@ -35,7 +35,6 @@ const projects = [
     description:
       'A digital document management system designed to streamline inward and outward official correspondence tracking, file status monitoring, and record keeping.',
     techStack: ['Java', 'Spring Boot', 'React.js', 'MySQL'],
-    status: 'Currently Working On',
     github: '#',
     live: '#',
   },

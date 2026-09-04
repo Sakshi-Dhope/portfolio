@@ -26,6 +26,7 @@
   position: relative;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
+  margin-bottom: 2rem;
 }
 
 .experience-card:hover {
