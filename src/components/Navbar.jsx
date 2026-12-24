@@ -78,7 +78,7 @@ const Navbar = () => {
 
         {/* Resume Action Button */}
         <a
-          href="/resume.pdf"
+          href="/resume.pdf?v=20261224"
           download="Sakshi_Dhope_Resume.pdf"
           className="navbar-resume-btn"
         >
@@ -130,7 +130,7 @@ const Navbar = () => {
               );
             })}
             <a
-              href="/resume.pdf"
+              href="/resume.pdf?v=20261224"
               download="Sakshi_Dhope_Resume.pdf"
               className="mobile-resume-btn"
               onClick={() => setMobileMenuOpen(false)}
