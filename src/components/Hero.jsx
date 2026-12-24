@@ -18,9 +18,9 @@ const Hero = () => {
   }, [titleIndex]);
 
   const stats = [
-    { num: '6+', label: 'Months Exp.' },
-    { num: '3+', label: 'Live Projects' },
-    { num: '8+', label: 'Technologies' },
+    { num: '1+', label: 'Year Exp.' },
+    { num: '8+', label: 'Live Projects' },
+    { num: '12+', label: 'Technologies' },
   ];
 
   return (
